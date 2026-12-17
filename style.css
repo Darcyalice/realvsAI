@@ -1,22 +1,22 @@
-
+ 
 /* =====================================
-   1. GENERAL WEBSITE STYLING
+   1. GENERAL STYLING
 ===================================== */
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #F7F1EB;
-  color: #3B2922;
+    font-family: Arial, sans-serif;
+    background: #F7F1EB;
+    color: #3B2922;
 }
 
 
@@ -25,72 +25,71 @@ body {
 ===================================== */
 
 .site-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 30px 20px;
-  background: #342619;
-  border-bottom: 1px solid #C5A995;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: #342619;
+    border-bottom: 1px solid #C5A995;
 }
 
 .site-header h2 {
-  font-size: 30px;
-  color: #cbbcb6;
+    font-size: 30px;
+    color: #F7F1EB;
 }
 
 .main-navigation {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 18px;
-  background: #E8D9CC;
-  border-bottom: 1px solid #2b2119;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px;
+    background: #E8D9CC;
+    border-bottom: 1px solid #342619;
 }
 
 .main-navigation a {
-  color: #3B2922;
-  text-decoration: none;
-  padding: 0 25px;
-  font-size: 16px;
-  border-right: 1px solid #322720;
+    color: #3B2922;
+    text-decoration: none;
+    padding: 0 25px;
+    font-size: 16px;
+    border-right: 1px solid #342619;
 }
 
 .main-navigation a:last-child {
-  border-right: none;
+    border-right: none;
 }
 
 .main-navigation a:hover {
-  color: #98745E;
+    color: #684536;
 }
 
-/* Header styling for pages using the older HTML structure */
+/* Older header layouts */
 
 header:not(.site-header) {
-  background: #E8D9CC;
-  padding: 25px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  border-bottom: 1px solid #C5A995;
+    background: #E8D9CC;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #C5A995;
 }
 
 header:not(.site-header) h2 {
-  font-size: 25px;
-  color: #684536;
+    font-size: 25px;
+    color: #684536;
 }
 
 nav a {
-  color: #3B2922;
-  text-decoration: none;
-  padding: 0 20px;
-  font-size: 14px;
+    color: #3B2922;
+    text-decoration: none;
+    padding: 0 20px;
 }
 
 nav a:hover {
-  color: #98745E;
+    color: #684536;
 }
 
 
@@ -99,14 +98,15 @@ nav a:hover {
 ===================================== */
 
 .intro-title {
-  text-align: center;
-  padding: 35px 20px;
-  background: #F7F1EB;
-  color: #684536;
+    text-align: center;
+    padding: 35px 20px;
+    background: #F7F1EB;
 }
 
-.intro-title h1 {
-  font-size: 36px;
+.intro-title h1,
+.intro-title h2 {
+    color: #684536;
+    font-size: 36px;
 }
 
 
@@ -115,151 +115,155 @@ nav a:hover {
 ===================================== */
 
 .slideshow {
-  position: relative;
-  width: 90%;
-  max-width: 1100px;
-  height: 650px;
-  margin: 40px auto;
-  overflow: hidden;
-  background: #E8D9CC;
-  border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(59, 41, 34, 0.12);
+    position: relative;
+    width: 90%;
+    max-width: 1100px;
+    height: 650px;
+    margin: 40px auto;
+    overflow: hidden;
+    background: #E8D9CC;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(59, 41, 34, 0.12);
 }
 
 .slide {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.8s ease;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease;
 }
 
 .slide.active {
-  opacity: 1;
-  visibility: visible;
-  z-index: 1;
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
 }
 
 /* Slideshow text panel */
 
 .slide-panel {
-  position: absolute;
-  top: 12%;
-  left: 8%;
-  width: min(52%, 700px);
-  min-height: 60%;
-  padding: 55px 45px;
-  background: rgba(247, 241, 235, 0.85);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+    position: absolute;
+    top: 12%;
+    left: 8%;
+    width: min(52%, 700px);
+    min-height: 60%;
+    padding: 55px 45px;
+    background: rgba(247, 241, 235, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.slide-panel h1,
+.slide-panel p {
+    color: #3B2922;
 }
 
 .slide-panel h1 {
-  color: #3B2922;
-  font-size: clamp(30px, 4vw, 55px);
-  letter-spacing: 3px;
-  margin-bottom: 30px;
+    font-size: clamp(30px, 4vw, 55px);
+    margin-bottom: 30px;
 }
 
 .slide-panel p {
-  color: #3B2922;
-  font-size: clamp(22px, 3vw, 38px);
-  line-height: 1.4;
-  margin: 30px 0;
+    font-size: clamp(22px, 3vw, 38px);
+    line-height: 1.4;
+    margin: 30px 0;
 }
 
 .line {
-  width: 45px;
-  height: 4px;
-  background: #684536;
+    width: 45px;
+    height: 4px;
+    background: #684536;
 }
 
 /* Slideshow arrows */
 
 .arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 5;
-  background: transparent;
-  border: none;
-  color: white;
-  font-size: 45px;
-  cursor: pointer;
-  padding: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+    padding: 15px;
 }
 
 .prev {
-  left: 10px;
+    left: 10px;
 }
 
 .next {
-  right: 10px;
+    right: 10px;
 }
 
 /* Slideshow dots */
 
 .dots {
-  position: absolute;
-  bottom: 30px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 5;
-  display: flex;
-  gap: 18px;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    display: flex;
+    gap: 18px;
 }
 
 .dot {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  border: 2px solid white;
-  background: white;
-  cursor: pointer;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: white;
+    cursor: pointer;
 }
 
 .dot.active {
-  background: transparent;
-  border: 3px solid #684536;
-  transform: scale(1.2);
+    background: transparent;
+    border: 3px solid #684536;
+    transform: scale(1.2);
 }
 
 
 /* =====================================
-   5. INTRODUCTION SECTION
+   5. INTRODUCTION
 ===================================== */
 
 .intro {
-  padding: 35px 12%;
-  text-align: center;
-  background: #F7F1EB;
-  color: #3B2922;
+    padding: 35px 12%;
+    text-align: center;
+    background: #F7F1EB;
 }
 
-.intro h1 {
-  font-size: 36px;
-  margin-bottom: 10px;
+.intro h1,
+.intro h2 {
+    color: #3B2922;
+    margin-bottom: 10px;
+    font-size: 36px;
 }
 
 .intro h3 {
-  font-size: 21px;
-  margin: 25px 0;
-  color: #684536;
+    font-size: 21px;
+    margin: 25px 0;
+    color: #684536;
 }
 
 .intro p {
-  font-size: 16px;
-  line-height: 1.8;
-  max-width: 850px;
-  margin: 15px auto;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 15px auto;
+    color: #49352D;
 }
 
 
@@ -269,26 +273,27 @@ nav a:hover {
 
 .about,
 .why {
-  padding: 45px 10%;
-  text-align: center;
+    padding: 45px 10%;
+    text-align: center;
 }
 
 .about h2,
 .why h2 {
-  font-size: 35px;
-  margin-bottom: 15px;
-  color: #322720;
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #3B2922;
 }
 
-.about p {
-  line-height: 1.7;
-  margin: 15px auto;
+.about p,
+.why p {
+    line-height: 1.7;
+    margin: 15px auto;
+    color: #49352D;
 }
 
 .why {
-  background: #E8D9CC;
-  line-height: 1.8;
-  color: #342619;
+    background: #E8D9CC;
+    line-height: 1.8;
 }
 
 
@@ -297,54 +302,47 @@ nav a:hover {
 ===================================== */
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
-  margin-top: 40px;
-  text-align: left;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    text-align: left;
 }
 
 .card img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  border-radius: 8px;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 .card h3 {
-  margin-top: 15px;
-  color: #684536;
+    margin-top: 15px;
+    color: #684536;
 }
 
 .card p {
-  margin-top: 8px;
-  line-height: 1.6;
+    margin-top: 8px;
+    line-height: 1.6;
+    color: #49352D;
 }
 
 .card-link {
-  display: block;
-  text-decoration: none;
-  color: inherit;
+    display: block;
+    text-decoration: none;
+    color: inherit;
 }
 
 .card-link .card {
-  padding: 15px;
-  border-radius: 10px;
-  transition: 0.3s ease;
-  cursor: pointer;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
 }
 
 .card-link .card:hover {
-  background: #E8D9CC;
-  transform: translateY(-5px);
-}
-
-.card-link .card h3 {
-  color: #684536;
-}
-
-.card-link .card p {
-  color: #98745E;
+    background: #E8D9CC;
+    transform: translateY(-5px);
 }
 
 
@@ -353,181 +351,177 @@ nav a:hover {
 ===================================== */
 
 .survey-button {
-  display: inline-block;
-  background: #684536;
-  color: white;
-  text-decoration: none;
-  padding: 17px 45px;
-  border-radius: 50px;
-  font-size: 20px;
-  font-weight: bold;
-  transition: 0.3s;
+    display: inline-block;
+    background: #684536;
+    color: #F7F1EB;
+    text-decoration: none;
+    padding: 17px 45px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .survey-button:hover {
-  background: #98745E;
-  transform: scale(1.04);
+    background: #49352D;
+    transform: scale(1.04);
 }
 
+
 /* =====================================
-   9. QUIZ PAGE
+   9. QUIZ
 ===================================== */
 
 #quiz-container {
-  max-width: 1050px;
-  margin: 15px auto 40px;
-  padding: 35px;
-  background: #FFFFFF;
-  border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(45, 23, 9, 0.08);
+    max-width: 1050px;
+    margin: 15px auto 40px;
+    padding: 35px;
+    background: #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(45, 23, 9, 0.08);
 }
 
 #quiz-container h2 {
-  margin-bottom: 20px;
+    margin-bottom: 20px;
 }
 
 #quiz-container button {
-  background: #4b392e;
-  color: white;
-  border: none;
-  padding: 14px 25px;
-  margin: 10px;
-  border-radius: 30px;
-  cursor: pointer;
-  transition: 0.3s;
+    background: #49352D;
+    color: #F7F1EB;
+    border: none;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 #quiz-container button:hover {
-  background: #684536;
+    background: #684536;
 }
 
 #quiz-container button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 #feedback {
-  margin: 20px;
-  font-weight: bold;
-  color: #684536;
+    margin: 20px;
+    font-weight: bold;
+    color: #684536;
 }
-/* Reduce space above quiz box */
 
 .about:has(#quiz-container) {
-  padding-top: 25px;
-}
-
-.about #quiz-container {
-  margin-top: 15px;
+    padding-top: 25px;
 }
 
 .about #quiz-container img {
-  display: block;
-  margin: 20px auto;
+    display: block;
+    margin: 20px auto;
 }
 
+
 /* =====================================
-   10. BEAUTY FILTER EXPERIMENT
+   10. BEAUTY FILTERS
 ===================================== */
 
 .beauty-page {
-  background: #F7F1EB;
-  color: #49352D;
+    background: #F7F1EB;
+    color: #49352D;
 }
 
 .beauty-page .about {
-  padding: 35px 10%;
+    padding: 35px 10%;
 }
 
 .beauty-page .about h2,
 .beauty-page .about h3 {
-  color: #49352D;
+    color: #49352D;
 }
 
 .beauty-page .about p {
-  color: #766057;
-  line-height: 1.7;
+    color: #49352D;
+    line-height: 1.7;
 }
 
 .filter-container {
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 35px;
-  background: #FFFAF5;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(50, 29, 21, 0.08);
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #FFFAF5;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(50, 29, 21, 0.08);
+}
+
+.filter-container h2,
+.filter-container label {
+    color: #49352D;
 }
 
 .filter-container h2 {
-  color: #49352D;
-  margin-bottom: 25px;
-}
-
-.filter-container label {
-  color: #49352D;
+    margin-bottom: 25px;
 }
 
 .photo-area {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 25px;
-  margin: 30px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 30px 0;
 }
 
 .photo-area img {
-  width: 100%;
-  max-height: 350px;
-  object-fit: contain;
-  margin-top: 15px;
-  border-radius: 10px;
-  background: #F7F1EB;
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    margin-top: 15px;
+    border-radius: 10px;
+    background: #F7F1EB;
 }
 
 .edited-photo {
-  overflow: hidden;
-  border-radius: 10px;
+    overflow: hidden;
+    border-radius: 10px;
 }
 
 .edited-photo img {
-  transform-origin: center;
+    transform-origin: center;
 }
 
 .slider-control {
-  margin: 25px 0;
-  text-align: left;
+    margin: 25px 0;
+    text-align: left;
 }
 
 .slider-control label {
-  display: block;
-  margin-bottom: 10px;
-  font-weight: bold;
-  color: #684536;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
 }
 
 .slider-control input {
-  width: 100%;
-  accent-color: #98745E;
-  cursor: pointer;
+    width: 100%;
+    accent-color: #684536;
+    cursor: pointer;
 }
 
 .filter-container button {
-  background: #49352D;
-  color: white;
-  border: none;
-  padding: 13px 25px;
-  margin: 15px 5px;
-  border-radius: 30px;
-  cursor: pointer;
-  transition: 0.3s;
+    background: #49352D;
+    color: #F7F1EB;
+    border: none;
+    padding: 13px 25px;
+    margin: 15px 5px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .filter-container button:hover {
-  background: #98745E;
+    background: #684536;
 }
 
 #photo-upload {
-  display: block;
-  margin: 15px auto;
+    display: block;
+    margin: 15px auto;
 }
 
 
@@ -536,141 +530,136 @@ nav a:hover {
 ===================================== */
 
 footer {
-  background: #3B2922;
-  color: #d8d0c8;
-  padding: 35px;
-  text-align: center;
-  border-top: 1px solid #C5A995;
+    background: #3B2922;
+    color: #F7F1EB;
+    padding: 35px;
+    text-align: center;
+    border-top: 1px solid #C5A995;
 }
 
 
 /* =====================================
-   12. MOBILE RESPONSIVE DESIGN
+   12. ACCESSIBILITY
+===================================== */
+
+/* Visible keyboard focus */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #684536;
+    outline-offset: 4px;
+}
+
+/* Hidden headings for screen readers */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* =====================================
+   13. MOBILE RESPONSIVE DESIGN
 ===================================== */
 
 @media (max-width: 650px) {
 
-  .site-header {
-    padding: 25px 15px;
-  }
+    .site-header {
+        padding: 25px 15px;
+    }
 
-  .site-header h2 {
-    font-size: 26px;
-  }
+    .site-header h2 {
+        font-size: 26px;
+    }
 
-  .main-navigation {
-    padding: 15px 5px;
-  }
+    .main-navigation {
+        padding: 15px 5px;
+    }
 
-  .main-navigation a {
-    padding: 0 12px;
-    font-size: 13px;
-  }
+    .main-navigation a {
+        padding: 0 12px;
+        font-size: 13px;
+    }
 
-  header:not(.site-header) {
-    flex-direction: column;
-  }
+    header:not(.site-header) {
+        flex-direction: column;
+    }
 
-  nav a {
-    margin: 7px;
-    padding: 0 10px;
-  }
+    nav a {
+        margin: 7px;
+        padding: 0 10px;
+    }
 
-  .intro-title h1 {
-    font-size: 28px;
-  }
+    .intro-title h1,
+    .intro-title h2 {
+        font-size: 28px;
+    }
 
-  .slideshow {
-    width: 94%;
-    height: 550px;
-    min-height: 450px;
-    margin: 25px auto;
-  }
+    .slideshow {
+        width: 94%;
+        height: 550px;
+        min-height: 450px;
+        margin: 25px auto;
+    }
 
-  .slide-panel {
-    left: 5%;
-    top: 15%;
-    width: 90%;
-    min-height: 55%;
-    padding: 30px 20px;
-  }
+    .slide-panel {
+        left: 5%;
+        top: 15%;
+        width: 90%;
+        min-height: 55%;
+        padding: 30px 20px;
+    }
 
-  .slide-panel p {
-    font-size: 23px;
-  }
+    .slide-panel p {
+        font-size: 23px;
+    }
 
-  .survey-button {
-    font-size: 18px;
-    padding: 15px 25px;
-  }
+    .survey-button {
+        font-size: 18px;
+        padding: 15px 25px;
+    }
 
-  .cards {
-    grid-template-columns: 1fr;
-  }
+    .cards,
+    .photo-area {
+        grid-template-columns: 1fr;
+    }
 
-  .photo-area {
-    grid-template-columns: 1fr;
-  }
+    .filter-container,
+    #quiz-container {
+        padding: 20px;
+    }
 
-  .filter-container,
-  #quiz-container {
-    padding: 20px;
-  }
+    .intro,
+    .about,
+    .why {
+        padding: 35px 7%;
+    }
 
-  .intro {
-    padding: 35px 7%;
-  }
-
-  .about,
-  .why {
-    padding: 35px 7%;
-  }
-
-/* =====================================
-   ACCESSIBILITY: TEXT COLOURS
-===================================== */
-
-/* Main website text */
-body {
-    color: #3B2922;
+    .beauty-page .about {
+        padding: 30px 7%;
+    }
 }
 
-/* Headings */
-h1, h2, h3, h4 {
-    color: #3B2922;
-}
 
-/* Paragraph text */
-p {
-    color: #49352D;
-}
+/* Reduce animations for visitors who prefer less motion */
 
-/* Welcome section */
-.intro-title h1,
-.intro-title h2,
-.intro-title p {
-    color: #684536;
-}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-/* About and why sections */
-.about p,
-.why p {
-    color: #3B2922;
-}
-
-/* Beauty filter page */
-.beauty-page .about p {
-    color: #49352D;
-}
-
-/* Links */
-a {
-    color: #684536;
-}
-
-/* Buttons */
-button,
-.survey-button {
-    background-color: #684536;
-    color: #F7F1EB;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
 }
