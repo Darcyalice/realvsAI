@@ -379,7 +379,7 @@ nav a:hover {
   padding: 35px;
   background: #FFFFFF;
   border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(50, 29, 21, 0.08);
+  box-shadow: 0 4px 15px rgba(45, 23, 9, 0.08);
 }
 
 #quiz-container h2 {
@@ -387,7 +387,7 @@ nav a:hover {
 }
 
 #quiz-container button {
-  background: #98745E;
+  background: #4b392e;
   color: white;
   border: none;
   padding: 14px 25px;

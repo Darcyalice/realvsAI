@@ -44,6 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // AI IMAGE QUIZ
 // ===================================
 
+
 const questions = [
   {
     image: "images/AI1.jpg",
@@ -59,8 +60,29 @@ const questions = [
     image: "images/AI3.jpg",
     answer: "real",
     explanation: "This image is real."
+  },
+  {
+    image: "images/AI4.jpg",
+    answer: "ai",
+    explanation: "This image is AI-generated."
+  },
+  {
+    image: "images/AI5.jpg",
+    answer: "real",
+    explanation: "This image is real."
+  },
+  {
+    image: "images/AI6.jpg",
+    answer: "ai",
+    explanation: "This image is AI-generated."
+  },
+  {
+    image: "images/AI7.jpg",
+    answer: "real",
+    explanation: "This image is real."
   }
 ];
+
 
 let currentQuestion = 0;
 let score = 0;
@@ -123,3 +145,27 @@ function nextQuestion() {
   });
 
 }
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({
+behavior: 'smooth'
+});
+});
+});
+
+const backToTop = document.createElement('button');
+backToTop.innerText = '↑ Top';
+backToTop.style.position = 'fixed';
+backToTop.style.bottom = '20px';
+backToTop.style.right = '20px';
+backToTop.style.display = 'none';
+backToTop.style.padding = '10px';
+backToTop.style.cursor = 'pointer';
+document.body.appendChild(backToTop);
+window.addEventListener('scroll', () => {
+backToTop.style.display = window.scrollY > 200 ? 'block' : 'none';
+});
+backToTop.addEventListener('click', () => {
+window.scrollTo({ top: 0, behavior: 'smooth' });
+});
