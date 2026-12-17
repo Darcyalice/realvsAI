@@ -631,3 +631,21 @@ footer {
   }
 
 }
+/* Improve text contrast */
+
+body {
+    color: #3B2922;
+}
+
+h1, h2, h3, h4, p, label {
+    color: #3B2922;
+}
+
+a {
+    color: #684536;
+}
+
+button, .survey-button {
+    background-color: #684536;
+    color: #F7F1EB;
+}
