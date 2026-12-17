@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond Reality | Beauty Filters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="beauty-page">
+
+  <!-- Header -->
+  <header class="site-header">
+    <h2>Beyond Reality</h2>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="beauty.html">Beauty Filters</a>
+  </nav>
+
+  <!-- Introduction -->
+  <section class="about">
+
+    <h2>Beauty Filters</h2>
+
+    <h3>How much can a filter change you?</h3>
+
+    <p>
+      The Beauty Filter Experiment allows you to explore the effects
+      of digital enhancement by adjusting different editing controls.
+      You can change the intensity of the effects and see how even
+      small alterations can create a noticeably different appearance.
+
+      Together, these interactive activities encourage indivoduals to question
+      the authenyicity of digital images and consider how these filters and editing tools
+      influence our perceptions of beauty, identity and reality. 
+    </p>
+
+    <!-- Photo editing experiment -->
+    <div class="filter-container">
+
+      <h2>Try the beauty filter experiment</h2>
+
+      <label for="photo-upload">Upload your photo</label>
+      <input type="file" id="photo-upload" accept="image/*">
+
+      <div class="photo-area">
+
+        <div>
+          <h3>Original</h3>
+          <img id="original-image" alt="Original photo">
+        </div>
+
+        <div>
+          <h3>Edited</h3>
+          <div class="edited-photo">
+            <img id="filtered-image" alt="Edited photo">
+          </div>
+        </div>
+
+      </div>
+
+      <h2>Control your edits</h2>
+
+      <div class="slider-control">
+        <label for="intensity">
+          Overall editing intensity:
+          <span id="intensity-value">100%</span>
+        </label>
+        <input type="range" id="intensity" min="0" max="100" value="100">
+      </div>
+
+      <div class="slider-control">
+        <label for="smooth">
+          Skin smoothing:
+          <span id="smooth-value">0%</span>
+        </label>
+        <input type="range" id="smooth" min="0" max="100" value="0">
+      </div>
+
+      <div class="slider-control">
+        <label for="brightness">
+          Brightness:
+          <span id="brightness-value">0%</span>
+        </label>
+        <input type="range" id="brightness" min="0" max="100" value="0">
+      </div>
+
+      <div class="slider-control">
+        <label for="saturation">
+          Colour saturation:
+          <span id="saturation-value">0%</span>
+        </label>
+        <input type="range" id="saturation" min="0" max="100" value="0">
+      </div>
+
+      <div class="slider-control">
+       <label for="softfocus">
+          Soft focus:
+         <span id="softfocus-value">0%</span>
+      </label>
+      <input type="range" id="softfocus" min="0" max="100" value="0">
+    </div>
+
+      <button onclick="resetFilters()">Reset all edits</button>
+
+    </div>
+
+    <!-- Reflection -->
+    <h2>Reflect on your results</h2>
+
+    <p> This is an opportuntity to releft on your experience with the beauty filter </p>
+      <p>How much did you change the original image?</p>
+      <p>Did the edited version look more attractive to you?</p>
+      <p>How might regularly seeing edited images affect
+      people's expectations of beauty?</p>
+
+  </section>
+<section class="why">
+    <h2>Why does it matter?</h2>
+    <p>
+    Digital editing and AI can have a significant impact on society,
+     influencing beauty standards, self-confidence and how we perceive 
+     reality. Digital manipulation is not just about changing how an image 
+     looks; it can also change how we see ourselves and the world around 
+     us. As AI blurs the line between real and artificial, it is increasingly
+    important to question what we see online and understand how technology
+     influences our everyday lives.
+     
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Beyond Reality
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

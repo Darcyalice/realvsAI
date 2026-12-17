@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond Reality</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+<header class="site-header">
+  <h2>Beyond Reality</h2>
+</header>
+
+<nav class="main-navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="beauty.html">Beauty Filters</a>
+</nav>
+
+  <section class="intro-title">
+  <h2>How well can you distiguish real from AI-generated images?</h2>
+  <p>AI-generated images are becoming increasingly realistic, making it harder
+     to recognise what is genuine and what has been digitally created.</p>
+     <p>Look carefully at each image and see if you can spot the difference.</p>
+  <p>Are you able to tell what's real?</p>
+  <p></p>
+</section>
+
+<section class="about">
+
+
+  <div id="quiz-container">
+    <h2 id="question-number">Question 1 of 3</h2>
+
+    <img id="quiz-image"
+      src="images/AI1.jpg"
+      alt="Quiz image"
+      style="width:100%; max-width:500px; border-radius:12px;">
+
+    <h3>What do you think this image is?</h3>
+
+    <div id="answers">
+      <button onclick="checkAnswer('real')">Real</button>
+      <button onclick="checkAnswer('ai')">AI-generated</button>
+    </div>
+
+    <p id="feedback"></p>
+
+    <button id="next-button" onclick="nextQuestion()" hidden>
+      Next question
+    </button>
+  </div>
+
+  <h2 id="final-score" hidden></h2>
+
+</section>
+</body>
+<section class="why">
+    <h2>Why does it matter?</h2>
+    <p>
+    Digital editing and AI can have a significant impact on society,
+     influencing beauty standards, self-confidence and how we perceive 
+     reality. Digital manipulation is not just about changing how an image 
+     looks; it can also change how we see ourselves and the world around 
+     us. As AI blurs the line between real and artificial, it is increasingly
+    important to question what we see online and understand how technology
+     influences our everyday lives.
+     
+    </p>
+  </section>
+
+  <footer>
+    Beyond Reality
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</html>
