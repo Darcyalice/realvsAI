@@ -1,142 +1,210 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <title>Beyond Reality </title>
-  <meta name="description" content="Discover how artificial intelligence is changing our perception of reality, authenticity and beauty standards on social media.">
-  <meta name="keywords" content="AI, artificial intelligence, social media, reality, authenticity, beauty standards, digital media">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beyond Reality | AI, Authenticity and Social Media</title>
+
+    <meta name="description" content="Discover how artificial intelligence is changing our perception of reality, authenticity and beauty standards on social media.">
+
+    <meta name="keywords" content="AI, artificial intelligence, social media, reality, authenticity, beauty standards, digital media">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  
-<header class="site-header">
-  <h2>Beyond Reality</h2>
-</header>
+    <!-- Header -->
+    <header class="site-header">
+        <h2>Beyond Reality</h2>
+    </header>
 
-<nav class="main-navigation">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="beauty.html">Beauty Filters</a>
-</nav>
+    <!-- Navigation -->
+    <nav class="main-navigation" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="beauty.html">Beauty Filters</a>
+    </nav>
 
-<section class="intro-title">
-  <h1>Welcome to Beyond Reality</h1>
-</section>
+    <!-- Main content -->
+    <main id="main-content">
 
-<section class="slideshow" id="home">
+        <!-- Welcome heading -->
+        <section class="intro-title">
+            <h1>Welcome to Beyond Reality</h1>
+        </section>
 
-  <!-- Slide 1 -->
-  <div class="slide active"
-      style="background-image: url('images/beauty.jpg')">
-    </div>
-      <div class="line"></div>
+        <!-- Slideshow -->
+        <section class="slideshow" id="home" aria-label="Featured images">
 
-  <!-- Slide 2 -->
-  <div class="slide"
-      style="background-image: url('images/artificial.jpg')">
-    </div>
+            <h2 class="visually-hidden">Explore reality and artificial intelligence</h2>
 
-  <!-- Slide 3 -->
-  <div class="slide"
-       style="background-image: url('images/reality.jpg')">
-      </div>
+            <!-- Slide 1 -->
+            <div class="slide active"
+                style="background-image: url('images/beauty.jpg')"
+                role="img"
+                aria-label="Portrait illustrating digital beauty standards">
+            </div>
 
-  <!-- Previous and next buttons -->
-  <button class="arrow prev" onclick="changeSlide(-1)">
-    &#10094;
-  </button>
+            <!-- Slide 2 -->
+            <div class="slide"
+                style="background-image: url('images/artificial.jpg')"
+                role="img"
+                aria-label="Image exploring artificial intelligence">
+            </div>
 
-  <button class="arrow next" onclick="changeSlide(1)">
-    &#10095;
-  </button>
+            <!-- Slide 3 -->
+            <div class="slide"
+                style="background-image: url('images/reality.jpg')"
+                role="img"
+                aria-label="Image exploring the relationship between reality and digital media">
+            </div>
 
-  <!-- Slide navigation dots -->
-  <div class="dots">
-    <button class="dot active" onclick="showSlide(0)" aria-label="Slide 1"></button>
-    <button class="dot" onclick="showSlide(1)" aria-label="Slide 2"></button>
-    <button class="dot" onclick="showSlide(2)" aria-label="Slide 3"></button>
-  </div>
-</section>
-<section class="intro">
-  <h1>What is real in the media?</h1>
+            <!-- Previous and next buttons -->
+            <button class="arrow prev"
+                type="button"
+                onclick="changeSlide(-1)"
+                aria-label="Previous slide">
+                &#10094;
+            </button>
 
-  <p>
-    Social media has significantly infuenced how we percive ourselves and others.
-    There has been a rise in the use of AI and digital beauty filters and technology 
-    which is transforming societys perceptions and how we define reality and authenticity online.
-  </p>
+            <button class="arrow next"
+                type="button"
+                onclick="changeSlide(1)"
+                aria-label="Next slide">
+                &#10095;
+            </button>
 
-  <p>
-   However, AI is becoming more advanced and it is becoming increasingly
-    difficult to distinguisgh between what is real and what has been digitally
-     manipulated. Images can be easily modified, editied, enhanced and entirely
-      AI generated content can appear very realistic and convincing. 
-  </p>
+            <!-- Slide navigation dots -->
+            <div class="dots" aria-label="Choose a slide">
+                <button class="dot active" type="button"
+                    onclick="showSlide(0)" aria-label="Show slide 1"></button>
 
-  <p>
-    Beyond Reality offers an interactive opportunity to explore the impact of
-     digital editing and artifical intelligence on the way we interpret images through
-     interactive experiments, image quizzes and beauty filter activities.
-     Through experimenting with filters, editing tools and cAI generated imagery so indviduals 
-     can discover how easily photographs canbe altered, ehnaced or completely fabricated.
-    By comparing real photographs with digitally manipulated and AI-generated images, the 
-    experience encourages users to question what they see, challenge their perceptions and consider
-     how technology is blurring the boundaries between reality and artificial creation.
-  </p>
+                <button class="dot" type="button"
+                    onclick="showSlide(1)" aria-label="Show slide 2"></button>
 
+                <button class="dot" type="button"
+                    onclick="showSlide(2)" aria-label="Show slide 3"></button>
+            </div>
 
-  <h2>Look Beyond Reality</h2>
-</section>
+        </section>
 
-<section class="about" id="about">
-  <h2>Discover the experiments</h2>
-  <p>
-    Explore the difference between reality and
-    artificial images.
-  </p>
+        <!-- Introduction -->
+        <section class="intro">
 
-  <div class="cards">
+            <h2>What is real in the media?</h2>
 
-    <!-- AI QUIZ LINK -->
-    <a href="quiz.html" class="card-link">
-      <div class="card">
-        <img src="images/quiz.jpg" alt="Portrait for AI quiz">
-        <h3>The AI Quiz</h3>
-        <p>Can you tell what is real?</p>
-      </div>
-    </a>
+            <p>
+                Social media has significantly influenced how we perceive
+                ourselves and others. There has been a rise in the use of AI,
+                digital beauty filters and technologies which are transforming
+                society's perceptions and how we define reality and authenticity online.
+            </p>
 
-    <!-- BEAUTY FILTER LINK -->
-    <a href="beauty.html" class="card-link">
-      <div class="card" id="beauty">
-        <img src="images/beauty.jpg" alt="Edited portrait">
-        <h3>The Beauty Filter</h3>
-        <p>Explore how filters change appearance.</p>
-      </div>
-    </a>
-  </div>
-</section>
-  <section class="why">
-    <h2>Why does it matter?</h2>
-    <p>
-    Digital editing and AI can have a significant impact on society,
-     influencing beauty standards, self-confidence and how we perceive 
-     reality. Digital manipulation is not just about changing how an image 
-     looks; it can also change how we see ourselves and the world around 
-     us. As AI blurs the line between real and artificial, it is increasingly
-    important to question what we see online and understand how technology
-     influences our everyday lives.
-     
-    </p>
-  </section>
+            <p>
+                However, AI is becoming more advanced and it is increasingly
+                difficult to distinguish between what is real and what has been
+                digitally manipulated. Images can be easily modified, edited,
+                enhanced and entirely AI-generated content can appear very
+                realistic and convincing.
+            </p>
 
-  <footer>
-    Beyond Reality
-  </footer>
-  
+            <p>
+                Beyond Reality offers an interactive opportunity to explore
+                the impact of digital editing and artificial intelligence on
+                the way we interpret images through interactive experiments,
+                image quizzes and beauty filter activities.
 
-  <script src="script.js"></script>
+                Through experimenting with filters, editing tools and
+                AI-generated imagery, visitors can discover how easily
+                photographs can be altered, enhanced or completely fabricated.
+
+                By comparing real photographs with digitally manipulated
+                and AI-generated images, the experience encourages users to
+                question what they see, challenge their perceptions and
+                consider how technology is blurring the boundaries between
+                reality and artificial creation.
+            </p>
+
+            <h2>Look Beyond Reality</h2>
+
+        </section>
+
+        <!-- Experiments -->
+        <section class="about" id="about">
+
+            <h2>Discover the experiments</h2>
+
+            <p>
+                Explore the difference between reality and artificial images.
+            </p>
+
+            <div class="cards">
+
+                <!-- AI Quiz -->
+                <a href="quiz.html" class="card-link">
+                    <div class="card">
+
+                        <img src="images/quiz.jpg"
+                            alt="Portrait used to introduce the AI image quiz">
+
+                        <h3>The AI Quiz</h3>
+
+                        <p>Can you tell what is real?</p>
+
+                    </div>
+                </a>
+
+                <!-- Beauty Filter -->
+                <a href="beauty.html" class="card-link">
+                    <div class="card" id="beauty">
+
+                        <img src="images/beauty.jpg"
+                            alt="Portrait illustrating digital beauty editing">
+
+                        <h3>The Beauty Filter</h3>
+
+                        <p>Explore how filters change appearance.</p>
+
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Why it matters -->
+        <section class="why">
+
+            <h2>Why does it matter?</h2>
+
+            <p>
+                Digital editing and AI can have a significant impact on society,
+                influencing beauty standards, self-confidence and how we perceive
+                reality. Digital manipulation is not just about changing how an
+                image looks; it can also change how we see ourselves and the
+                world around us.
+
+                As AI blurs the line between real and artificial, it is
+                increasingly important to question what we see online and
+                understand how technology influences our everyday lives.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        Beyond Reality
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
 </body>
 </html>
