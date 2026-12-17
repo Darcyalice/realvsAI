@@ -626,26 +626,51 @@ footer {
     padding: 35px 7%;
   }
 
-  .beauty-page .about {
-    padding: 30px 7%;
-  }
+/* =====================================
+   ACCESSIBILITY: TEXT COLOURS
+===================================== */
 
-}
-/* Improve text contrast */
-
+/* Main website text */
 body {
     color: #3B2922;
 }
 
-h1, h2, h3, h4, p, label {
+/* Headings */
+h1, h2, h3, h4 {
     color: #3B2922;
 }
 
+/* Paragraph text */
+p {
+    color: #49352D;
+}
+
+/* Welcome section */
+.intro-title h1,
+.intro-title h2,
+.intro-title p {
+    color: #684536;
+}
+
+/* About and why sections */
+.about p,
+.why p {
+    color: #3B2922;
+}
+
+/* Beauty filter page */
+.beauty-page .about p {
+    color: #49352D;
+}
+
+/* Links */
 a {
     color: #684536;
 }
 
-button, .survey-button {
+/* Buttons */
+button,
+.survey-button {
     background-color: #684536;
     color: #F7F1EB;
 }
